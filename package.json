@@ -160,6 +160,12 @@
     "yarn-binary:download": "corepack pack -o .yarn/yarn-corepack.tgz",
     "yarn-binary:hydrate": "corepack hydrate .yarn/yarn-corepack.tgz --activate"
   },
+  "previewBuilds": {
+    "@metamask/transaction-controller": {
+      "type": "breaking",
+      "previewVersion": "65.0.0-preview-156c8ccf7"
+    }
+  },
   "resolutions": {
     "@metamask/bridge-controller": "72.0.0",
     "@metamask/bridge-status-controller": "71.1.1",
