@@ -1,7 +1,7 @@
 import { Wallet } from '@metamask-previews/wallet';
 import { Json } from '@metamask/utils';
-import { getKeyringBuilders } from './keyrings';
 import { RootMessenger } from '../lib/messenger';
+import { getKeyringBuilders } from './keyrings';
 
 export function initializeWallet(
   messenger: RootMessenger,
