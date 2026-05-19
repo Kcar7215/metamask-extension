@@ -5563,6 +5563,20 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@metamask-previews/wallet@npm:0.0.0-preview-48f8c56b7":
+  version: 0.0.0-preview-48f8c56b7
+  resolution: "@metamask-previews/wallet@npm:0.0.0-preview-48f8c56b7"
+  dependencies:
+    "@metamask/base-controller": "npm:^9.1.0"
+    "@metamask/browser-passworder": "npm:^6.0.0"
+    "@metamask/keyring-controller": "npm:^25.5.0"
+    "@metamask/messenger": "npm:^1.2.0"
+    "@metamask/scure-bip39": "npm:^2.1.1"
+    "@metamask/utils": "npm:^11.9.0"
+  checksum: 10/ba8adf28a2be696f54f78cd80db28c6da3ce127d99bb89cf9eb5d5f1e2b6824e648b468659a7fa7d298c7718708ecab434b97d8cf1adbc62640d0d23c6c3cb21
+  languageName: node
+  linkType: hard
+
 "@metamask/7715-permission-types@npm:^0.6.0":
   version: 0.6.0
   resolution: "@metamask/7715-permission-types@npm:0.6.0"
@@ -33635,6 +33649,7 @@ __metadata:
     "@lydell/node-pty": "npm:^1.1.0"
     "@material-ui/core": "npm:^4.12.4"
     "@material-ui/pickers": "npm:^3.3.11"
+    "@metamask-previews/wallet": "npm:0.0.0-preview-48f8c56b7"
     "@metamask/7715-permission-types": "npm:^0.6.0"
     "@metamask/abi-utils": "npm:^3.0.0"
     "@metamask/account-api": "npm:^1.0.4"
