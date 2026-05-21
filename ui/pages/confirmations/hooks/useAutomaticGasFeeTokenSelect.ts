@@ -23,7 +23,8 @@ export function useAutomaticGasFeeTokenSelect() {
   const { currentConfirmation: transactionMeta } =
     useConfirmContext<TransactionMeta>();
 
-  const { hasInsufficientBalance } = useHasInsufficientBalance();
+  const { hasInsufficientBalance, isNativeBalanceKnown } =
+    useHasInsufficientBalance();
   const { updateTransactionEventFragment } = useTransactionEventFragment();
 
   const {
@@ -67,6 +68,7 @@ export function useAutomaticGasFeeTokenSelect() {
   const shouldSelect =
     Boolean(firstGasFeeTokenAddress) &&
     ((isGaslessSupportedAndFinished &&
+      isNativeBalanceKnown &&
       hasInsufficientBalance &&
       !selectedGasFeeToken) ||
       hasSelectedGasFeeTokenNotInList);
